@@ -1,0 +1,22 @@
+agents: []
+collaboration:
+  routing: []
+  review: []
+humanInvolveRules:
+  defaults:
+    - missing-owner
+    - cross-domain-impact
+    - unknown-decision
+companyContext:
+  industry: "open-source-health-dev-tools"
+  stage: "active-development"
+  techStackConstraints:
+    - "Next.js 16 with App Router"
+    - "TypeScript"
+    - "Chrome Extensions Manifest V3"
+    - "Cloudflare Workers"
+    - "GitHub Actions for CI/CD"
+  culture:
+    - "privacy-first"
+    - "transparent-algorithms"
+    - "public-health-awareness"
