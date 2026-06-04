@@ -1,11 +1,19 @@
 ---
 title: "Source Repos"
-owners: []
+owners: ["serenakeyitan"]
 ---
 
 # Source Repos
 
-Generated from the managed code-repo registry block in `AGENTS.md` / `CLAUDE.md`. This is the quickest index of the code repos described by this Context Tree.
+Source repositories bound to this context tree:
 
-No managed code repos have been recorded yet.
+## hantavirus-tracker
+- **URL**: https://github.com/serenakeyitan/hantavirus-tracker
+- **Description**: Live hantavirus surveillance map combining CDC NNDSS and WHO Disease Outbreak News
+- **Domain**: health-surveillance
+
+## real-stars
+- **URL**: https://github.com/serenakeyitan/real-stars
+- **Description**: Chrome extension that exposes fake stars on GitHub repos using MAD burst detection
+- **Domain**: developer-tools
 
