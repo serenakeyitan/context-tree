@@ -1,0 +1,17 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# First Tree
+.first-tree/tmp/
+
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
